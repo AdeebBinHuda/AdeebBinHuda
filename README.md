@@ -1,9 +1,9 @@
 # 💫 About Me:
 Hi, I'm @Adeeb-Bin-Huda<br>
 👀 I'm interested in Backend Development with Java & Spring Boot, Competitive Programming, and AI.<br>
-🌱 I'm currently learning Advanced System Design Patterns and Spring Boot Microservices.<br>
+🌱 I'm currently learning Python, AI/ML, Advanced System Design Patterns.<br>
 💞️ 🤝 Looking to Collaborate: Open to Java-based projects, particularly those involving Spring Boot, API development, or algorithmic challenges. <br>
-📫 B.Sc. in CSE | CGPA: 3.49/4.00 | Chattogram, Bangladesh.
+📫 B.Sc. in CSE | CGPA: 3.53/4.00 |  Bangladesh.
 😄 Solved 400+ problems on Codeforces | Member of BGCTUB Coding Club & IT Club.<br>
 ⚡ Fun fact: I built an enterprise hotel booking system and a job portal integrating third-party APIs!
 
