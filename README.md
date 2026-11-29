@@ -4,79 +4,54 @@ I'm a Computer Science and Engineering graduate interested in building intellige
 
 I have a foundation in C++ and Java, Object-Oriented Programming, and Backend Development with Spring Boot. I'm currently expanding my knowledge of AI/ML, Deep Learning, and Agentic AI while exploring research-oriented approaches to solving real-world problems.
 
-👨‍💻 Areas of Interest
+## 👨‍💻 Areas of Interest
 
-AI Engineering: Machine Learning, Deep Learning, and AI-powered applications.
+**AI Engineering:** Machine Learning, Deep Learning, and AI-powered applications.<br>
+**Agentic AI:** AI Agents, LLM-based applications, and intelligent automation.<br>
+**Software Engineering:**  Java, Spring Boot, Backend Development, and REST APIs.<br>
+**System Design:**  Scalable software architecture and design patterns.<br>
+**Research:**  Exploring emerging AI technologies and their practical applications.<br>
+**Problem Solving:**  Data Structures, Algorithms, and Competitive Programming.<br>
 
-Agentic AI: AI Agents, LLM-based applications, and intelligent automation.
+## 🌱 Currently Learning
 
-Software Engineering: Java, Spring Boot, Backend Development, and REST APIs.
+-Python for AI/ML and Deep Learning.<br>
+-Machine Learning and Neural Networks.<br>
+-Agentic AI and Large Language Model (LLM) applications.<br>
+-Advanced System Design and Software Architecture.<br>
+-Building AI-powered applications and integrating them with backend systems.<br>
 
-System Design: Scalable software architecture and design patterns.
+## 🛠️ Technical Skills
 
-Research: Exploring emerging AI technologies and their practical applications.
+**Languages:** C, C++, Java, Python<br>
+**Backend:** Spring Boot, REST API Development<br>
+**Database:** MySQL<br>
+**Tools:** Git, GitHub, Postman<br>
+**Core Concepts:** OOP, Data Structures & Algorithms, System Design<br>
+**AI/ML:** Machine Learning, Deep Learning (Learning)<br>
 
-Problem Solving: Data Structures, Algorithms, and Competitive Programming.
+## 🚀 Projects & Experience
 
-🌱 Currently Learning
+-Developed a Hotel Booking System using Spring Boot, Angular, and MySQL, featuring hotel registration, location search, room booking, and email authentication.<br>
+-Built a Job Portal using Java Servlets, JSP, JDBC, and Gson.**
+-Developed a Student Management REST API using Spring Boot and MySQL.<br>
+-Worked on a Seller Onboarding Performance Analytics Dashboard using Python, Pandas, and Excel.<br>
 
-Python for AI/ML and Deep Learning.
+## 🏆 Achievements & Activities
 
-Machine Learning and Neural Networks.
+-Solved 400+ algorithmic problems across Codeforces, LeetCode, and other online judges.<br>
+-Member of BGCTUB Coding Club.<br>
+-Participated in university programming contests and software exhibitions.<br>
+-Served as a Class Representative.<br>
+-Technical blogger sharing programming and technology-related knowledge.<br>
 
-Agentic AI and Large Language Model (LLM) applications.
+## 🤝 Let's Collaborate
 
-Advanced System Design and Software Architecture.
-
-Building AI-powered applications and integrating them with backend systems.
-
-🛠️ Technical Skills
-
-Languages: C, C++, Java, Python
-
-Backend: Spring Boot, REST API Development
-
-Database: MySQL
-
-Tools: Git, GitHub, Postman
-
-Core Concepts: OOP, Data Structures & Algorithms, System Design
-
-AI/ML: Machine Learning, Deep Learning (Learning)
-
-🚀 Projects & Experience
-
-Developed a Hotel Booking System using Spring Boot, Angular, and MySQL, featuring hotel registration, location search, room booking, and email authentication.
-
-Built a Job Portal using Java Servlets, JSP, JDBC, and Gson.
-
-Developed a Student Management REST API using Spring Boot and MySQL.
-
-Worked on a Seller Onboarding Performance Analytics Dashboard using Python, Pandas, and Excel.
-
-🏆 Achievements & Activities
-
-Solved 400+ algorithmic problems across Codeforces, LeetCode, and other online judges.
-
-Member of BGCTUB Coding Club.
-
-Participated in university programming contests and software exhibitions.
-
-Served as a Class Representative.
-
-Technical blogger sharing programming and technology-related knowledge.
-
-🤝 Let's Collaborate
-
-I'm open to collaborating on projects involving:
-
-Java and Spring Boot backend development.
-
-AI/ML applications and intelligent systems.
-
-Agentic AI and LLM-based projects.
-
-Research-oriented AI projects and algorithmic problem solving.
+### I'm open to collaborating on projects involving:
+-AI/ML applications and intelligent systems.<br>
+-Agentic AI and LLM-based projects.<br>
+-Research-oriented AI projects and algorithmic problem solving.<br>
+-Java and Spring Boot backend development.<br>
 
 
 
