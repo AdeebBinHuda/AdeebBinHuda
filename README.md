@@ -1,11 +1,83 @@
-# 💫 About Me:
-Hi, I'm @Adeeb-Bin-Huda<br>
-👀 I'm interested in Backend Development with Java & Spring Boot, Competitive Programming, and AI.<br>
-🌱 I'm currently learning Python, AI/ML, Advanced System Design Patterns.<br>
-💞️ 🤝 Looking to Collaborate: Open to Java-based projects, particularly those involving Spring Boot, API development, or algorithmic challenges. <br>
-📫 B.Sc. in CSE | CGPA: 3.53/4.00 |  Bangladesh.
-😄 Solved 400+ problems on Codeforces | Member of BGCTUB Coding Club & IT Club.<br>
-⚡ Fun fact: I built an enterprise hotel booking system and a job portal integrating third-party APIs!
+# Computer Science & Engineering Graduate | AI/ML Engineer | Software Developer
+
+I'm a Computer Science and Engineering graduate interested in building intelligent systems and practical software solutions. My interests lie at the intersection of Artificial Intelligence, Software Engineering, and System Design.
+
+I have a foundation in C++ and Java, Object-Oriented Programming, and Backend Development with Spring Boot. I'm currently expanding my knowledge of AI/ML, Deep Learning, and Agentic AI while exploring research-oriented approaches to solving real-world problems.
+
+👨‍💻 Areas of Interest
+
+AI Engineering: Machine Learning, Deep Learning, and AI-powered applications.
+
+Agentic AI: AI Agents, LLM-based applications, and intelligent automation.
+
+Software Engineering: Java, Spring Boot, Backend Development, and REST APIs.
+
+System Design: Scalable software architecture and design patterns.
+
+Research: Exploring emerging AI technologies and their practical applications.
+
+Problem Solving: Data Structures, Algorithms, and Competitive Programming.
+
+🌱 Currently Learning
+
+Python for AI/ML and Deep Learning.
+
+Machine Learning and Neural Networks.
+
+Agentic AI and Large Language Model (LLM) applications.
+
+Advanced System Design and Software Architecture.
+
+Building AI-powered applications and integrating them with backend systems.
+
+🛠️ Technical Skills
+
+Languages: C, C++, Java, Python
+
+Backend: Spring Boot, REST API Development
+
+Database: MySQL
+
+Tools: Git, GitHub, Postman
+
+Core Concepts: OOP, Data Structures & Algorithms, System Design
+
+AI/ML: Machine Learning, Deep Learning (Learning)
+
+🚀 Projects & Experience
+
+Developed a Hotel Booking System using Spring Boot, Angular, and MySQL, featuring hotel registration, location search, room booking, and email authentication.
+
+Built a Job Portal using Java Servlets, JSP, JDBC, and Gson.
+
+Developed a Student Management REST API using Spring Boot and MySQL.
+
+Worked on a Seller Onboarding Performance Analytics Dashboard using Python, Pandas, and Excel.
+
+🏆 Achievements & Activities
+
+Solved 400+ algorithmic problems across Codeforces, LeetCode, and other online judges.
+
+Member of BGCTUB Coding Club.
+
+Participated in university programming contests and software exhibitions.
+
+Served as a Class Representative.
+
+Technical blogger sharing programming and technology-related knowledge.
+
+🤝 Let's Collaborate
+
+I'm open to collaborating on projects involving:
+
+Java and Spring Boot backend development.
+
+AI/ML applications and intelligent systems.
+
+Agentic AI and LLM-based projects.
+
+Research-oriented AI projects and algorithmic problem solving.
+
 
 
 ## 🌐 Socials:
