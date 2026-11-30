@@ -33,7 +33,7 @@ I have a foundation in C++ and Java, Object-Oriented Programming, and Backend De
 ## 🚀 Projects & Experience
 
 -Developed a Hotel Booking System using Spring Boot, Angular, and MySQL, featuring hotel registration, location search, room booking, and email authentication.<br>
--Built a Job Portal using Java Servlets, JSP, JDBC, and Gson.**
+-Built a Job Portal using Java Servlets, JSP, JDBC, and Gson.<br>
 -Developed a Student Management REST API using Spring Boot and MySQL.<br>
 -Worked on a Seller Onboarding Performance Analytics Dashboard using Python, Pandas, and Excel.<br>
 
