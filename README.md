@@ -1,4 +1,4 @@
-# Computer Science & Engineering Graduate | AI/ML Engineer | Software Developer
+# Computer Science & Engineering Graduate | AI/ML Engineer | System Design
 
 I'm a Computer Science and Engineering graduate interested in building intelligent systems and practical software solutions. My interests lie at the intersection of Artificial Intelligence, Software Engineering, and System Design.
 
