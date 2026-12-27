@@ -1,16 +1,12 @@
 <img width="1584" height="396" alt="Neutral Minimalist Graphic Designer New LinkedIn Banner" src="https://github.com/user-attachments/assets/b8519b88-1e11-46f5-be28-dd0b40f97c90" />
 
-# Computer Science & Engineering Graduate | AI/ML Engineer | System Design
-
-I'm a Computer Science and Engineering graduate interested in building intelligent systems and practical software solutions. My interests lie at the intersection of Artificial Intelligence, Software Engineering, and System Design.
-
-I have a foundation in C++ and Java, Object-Oriented Programming, and Backend Development with Spring Boot. I'm currently expanding my knowledge of AI/ML, Deep Learning, and Agentic AI while exploring research-oriented approaches to solving real-world problems.
+# Computer Science & Engineering Graduate | AI/ML Engineer | Agentic AI | System Design
 
 ## 👨‍💻 Areas of Interest
 
 **AI Engineering:** Machine Learning, Deep Learning, and AI-powered applications.<br>
 **Agentic AI:** AI Agents, LLM-based applications, and intelligent automation.<br>
-**Software Engineering:**  Java, Spring Boot, Backend Development, and REST APIs.<br>
+**Software Engineering:**  FDE, Java, Spring Boot, Backend Development, and REST APIs.<br>
 **System Design:**  Scalable software architecture and design patterns.<br>
 **Research:**  Exploring emerging AI technologies and their practical applications.<br>
 **Problem Solving:**  Data Structures, Algorithms, and Competitive Programming.<br>
