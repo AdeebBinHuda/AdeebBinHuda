@@ -1,3 +1,5 @@
+<img width="1584" height="396" alt="Neutral Minimalist Graphic Designer New LinkedIn Banner" src="https://github.com/user-attachments/assets/b8519b88-1e11-46f5-be28-dd0b40f97c90" />
+
 # Computer Science & Engineering Graduate | AI/ML Engineer | System Design
 
 I'm a Computer Science and Engineering graduate interested in building intelligent systems and practical software solutions. My interests lie at the intersection of Artificial Intelligence, Software Engineering, and System Design.
